@@ -47,14 +47,14 @@ const mp3s = [
   },
 
   {
-    name: "Olhos Vetados - SEM_GUITARRA (2025-08-24)",
+    name: "Olhos Vetados - SEM GUITARRA (2025-08-24)",
     url: "/mp3/Olhos Vetados(2025-08-24)_SEM_GUITARRA.m4a",
     new: false,
     category: "main"
   },
 
   {
-    name: "Mensagens Subliminares - SEM_GUITARRA (2025-08-24)",
+    name: "Mensagens Subliminares - SEM GUITARRA (2025-08-24)",
     url: "/mp3/Mensagens Subliminares 2(2025-08-24)_SEM_GUITARRA.m4a",
     new: false,
     category: "main"
@@ -75,14 +75,14 @@ const mp3s = [
   },
 	
 	{
-    name: "A Brigada do Ego SEM BAIXO OBS: Afinação errada em C# (2026-12-13)",
+    name: "A Brigada do Ego - SEM BAIXO - OBS: Afinação errada em C# (2026-12-13)",
     url: "/mp3/A Brigada do Ego SEM BAIXO_AFINAÇÃO ERRADA (2026-12-13).m4a",
     new: true,
     category: "main"
   },	
 	
 	{
-    name: "A Brigada do Ego SEM GUITARRA (2026-12-13)",
+    name: "A Brigada do Ego - SEM GUITARRA (2026-12-13)",
     url: "/mp3/A Brigada do Ego_SEM GUITARRA (2026-12-13).m4a",
     new: true,
     category: "main"
