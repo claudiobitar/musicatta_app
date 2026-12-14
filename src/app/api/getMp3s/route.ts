@@ -47,23 +47,16 @@ const mp3s = [
   },
 
   {
-    name: "Olhos Vetados (2025-02-16)",
-    url: "/mp3/OlhosVetados(2025-02-16).m4a",
-    new: false,
-    category: "main"
-  },  
-
-  {
     name: "Olhos Vetados - SEM_GUITARRA (2025-08-24)",
     url: "/mp3/Olhos Vetados(2025-08-24)_SEM_GUITARRA.m4a",
-    new: true,
+    new: false,
     category: "main"
   },
 
   {
     name: "Mensagens Subliminares - SEM_GUITARRA (2025-08-24)",
     url: "/mp3/Mensagens Subliminares 2(2025-08-24)_SEM_GUITARRA.m4a",
-    new: true,
+    new: false,
     category: "main"
   },
 
@@ -80,6 +73,21 @@ const mp3s = [
     new: false,
     category: "main"
   },
+	
+	{
+    name: "A Brigada do Ego SEM BAIXO OBS: Afinação errada em C# (2026-12-13)",
+    url: "/mp3/A Brigada do Ego SEM BAIXO_AFINAÇÃO ERRADA (2026-12-13).m4a",
+    new: true,
+    category: "main"
+  },	
+	
+	{
+    name: "A Brigada do Ego SEM GUITARRA (2026-12-13)",
+    url: "/mp3/A Brigada do Ego_SEM GUITARRA (2026-12-13).m4a",
+    new: true,
+    category: "main"
+  },
+	
   
   {
     name: "Groove Aliens",
@@ -115,6 +123,14 @@ const mp3s = [
     new: false,
     category: "early"
   },
+	
+	{
+    name: "Olhos Vetados (2025-02-16)",
+    url: "/mp3/OlhosVetados(2025-02-16).m4a",
+    new: false,
+    category: "early"
+  },  
+	
   {
     name: "Mensagens Subliminares - Partitura da bateria",
     url: "/pdf/Mensagens_Subliminares_BATERIA.pdf",
@@ -124,19 +140,19 @@ const mp3s = [
 	{
     name: "A Brigada do Ego - Partitura da bateria",
     url: "/pdf/A Brigada do Ego_BATERIA.pdf",
-    new: true,
+    new: false,
     category: "sheet music"
   },	
 	{
     name: "A Brigada do Ego - Tablatura da guitarra",
     url: "/pdf/A Brigada do Ego_GUITARRA.pdf",
-    new: true,
+    new: false,
     category: "sheet music"
   },	 	
 	{
     name: "A Brigada do Ego - Versão 2026",
     url: "/mp3/mids/A Brigada_do_Ego_2026_04_192kbs.mp3",
-    new: true,
+    new: false,
     category: "mids"
   }
   
